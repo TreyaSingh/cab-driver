@@ -15,7 +15,7 @@ try:
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="manya@2805",  # Leave empty string for XAMPP default, or add 'treya2468' if configured
+        password="manya@2805",  
         database="treyaproj"
     )
     cursor = conn.cursor()
